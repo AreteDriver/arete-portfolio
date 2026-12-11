@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aretedriver.dev/sitemap.xml
+Sitemap: https://aretedriver.github.io/arete-portfolio/sitemap.xml
