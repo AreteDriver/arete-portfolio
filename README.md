@@ -8,7 +8,7 @@ Single-page static HTML site deployed through GitHub Pages. It highlights practi
 
 [GitHub Pages](https://aretedriver.github.io/arete-portfolio/)
 
-The `aretedriver.dev` custom-domain and DNS migration is a separate follow-up and is not implied by a successful Pages deployment.
+GitHub Pages is the canonical public address.
 
 ## Features
 
