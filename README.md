@@ -1,31 +1,9 @@
-# Arete Portfolio
+# James C. Young · Engineering portfolio
 
-Professional portfolio for AI operations, enablement, workflow automation, and practical tooling.
+[View the portfolio](https://aretedriver.github.io/arete-portfolio/)
 
-Single-page static HTML site deployed through GitHub Pages. It highlights practical work in MCP operations, evaluation, governance, cost visibility, documentation, and reliable human-AI handoffs.
+Three case studies cover support automation, evaluation of structured responses and desktop interface testing. Each describes the problem, the implementation and the limits of the evidence.
 
-## Live
+GitHub Pages publishes the static site from main. Open index.html directly or run `python3 -m http.server 8000` from the repository root and visit http://localhost:8000.
 
-[GitHub Pages](https://aretedriver.github.io/arete-portfolio/)
-
-GitHub Pages is the canonical public address.
-
-## Features
-
-- Single-page responsive design
-- Project showcases with live links
-- Playable itch.io releases with explicit playtest status
-- SEO optimized (sitemap, robots.txt, OG tags)
-- GitHub Pages deployment from `main`
-
-## Development
-
-Static HTML — open `index.html` in a browser or serve locally:
-
-```bash
-python -m http.server 8000
-```
-
-## License
-
-Proprietary
+See [LICENSE](LICENSE) for terms.
