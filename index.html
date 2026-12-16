@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>James C. Young | AI Implementation &amp; Enablement</title>
-<meta name="description" content="AI implementation and workflow automation shaped by Lean operations. Explore Arete Mind, MCP Manager, and practical evaluation tools.">
+<meta name="description" content="AI implementation and workflow automation shaped by Lean operations. Explore agent-lint, MCP Manager, and practical evaluation tools.">
 <link rel="icon" type="image/jpeg" href="logo.jpg">
 <meta property="og:title" content="James C. Young | AI Implementation &amp; Enablement">
 <meta property="og:description" content="Practical AI operations, evaluation, governance, MCP tooling, documentation, and reliable human-AI handoffs.">
@@ -1040,7 +1040,7 @@ button.install-cmd {
   </picture>
   <h1 class="hero-brand">James C. Young</h1>
   <p class="hero-tagline">AI implementation &amp; enablement · Workflow automation · Lean operations</p>
-  <a class="hero-cta" href="#arete-mind-case-study">Read the Arete Mind case study</a>
+  <a class="hero-cta" href="#current-focus">See selected projects</a>
   <a class="hero-cta" href="#tools" style="margin-left:12px;background:transparent;border:2px solid var(--accent);color:var(--accent)">Explore tools</a>
   <p class="hero-bio">I spent 17 years in manufacturing and logistics. Now I build the systems I wish existed when I was running shifts.</p>
   <p class="hero-hire" style="margin-top:0.5rem;font-size:0.95rem;color:var(--text-muted)">
@@ -1103,10 +1103,10 @@ button.install-cmd {
     <div class="flagship-grid">
       <div class="flagship-card">
         <div class="flagship-header">
-          <a href="https://github.com/AreteDriver/arete-mind" target="_blank" rel="noopener" class="flagship-name" style="text-decoration:none;color:#fff">Arete Mind (formerly Animus)</a>
-          <span class="case-card-live" style="background:#8b5cf6">FLAGSHIP · IN QUALIFICATION</span>
+          <a href="https://github.com/AreteDriver/agent-lint" target="_blank" rel="noopener" class="flagship-name" style="text-decoration:none;color:#fff">agent-lint</a>
+          <span class="case-card-live" style="background:#8b5cf6">WORKFLOW CHECKS</span>
         </div>
-        <p class="flagship-desc">A local-first AI environment for delegating bounded work, verifying results independently, and keeping the operator in control. Start with the <a href="#arete-mind-case-study">engineering case study</a>.</p>
+        <p class="flagship-desc">Checks agent workflow files for configuration mistakes, reliability risks, and potential costs before a run starts.</p>
       </div>
 
       <div class="flagship-card">
@@ -1145,12 +1145,12 @@ button.install-cmd {
 
   <section id="arete-mind-case-study" class="section" aria-labelledby="arete-mind-case-study-title">
     <h2 id="arete-mind-case-study-title" class="section-title"><span>//</span> Case study: What counts as done?</h2>
-    <p class="section-thesis">Arete Mind · Local AI workflow qualification</p>
+    <p class="section-thesis">Retired research project · Arete Mind</p>
     <div class="flagship-card">
       <p class="flagship-desc"><strong>The task:</strong> I gave a local model one narrow bug fix: make the Python code index keep decorators with the class they belong to. The model could edit one file and could not push or release anything.</p>
       <p class="flagship-desc"><strong>How I checked it:</strong> Arete Mind coordinated the work, Forgehand made the edit, and an independent verifier checked the result before the Governor accepted it. A separate read-only trial verified that a saved checkpoint could resume under the same run ID.</p>
-      <p class="flagship-desc"><strong>What the tests taught me:</strong> In a later trial, both checks passed, but the worker ran out of steps before it recorded completion. The Governor stopped the run rather than calling it done. One accepted real task is useful evidence; repeatable engineering work is still being qualified.</p>
-      <p class="flagship-desc"><a href="https://github.com/AreteDriver/arete-mind">Inspect the public Arete Mind repository</a></p>
+      <p class="flagship-desc"><strong>What the tests taught me:</strong> In a later trial, both checks passed, but the worker ran out of steps before it recorded completion. The Governor stopped the run rather than calling it done. I kept the distinction between passing checks and completing the task when I retired the project.</p>
+      <p class="flagship-desc"><a href="https://github.com/AreteDriver/arete-mind">View the archived research</a></p>
     </div>
   </section>
 
